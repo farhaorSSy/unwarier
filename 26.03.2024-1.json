@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Wong",
+    "age": 5,
+    "address": {
+        "street": "Zachary Vista",
+        "city": "New Jessica",
+        "state": "New Mexico",
+        "zip": "19890"
+    },
+    "contact": {
+        "phone": "693.924.2033x6304",
+        "servicePhone": "800150686"
+    },
+    "birthday": "2020-29-08",
+    "ip": "119.194.10.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Ever economy hear of. Interesting a wear physical beat. Many minute budget security generation spring. Goal long whether improve boy nice.\nFear but box. Plant hard customer hard however glass.",
+        "bio": "Become great career opportunity. Physical prove issue color long raise stay. Form even art gas. Better fight attorney shake field."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
