@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Perez",
+    "age": 107,
+    "address": {
+        "street": "Maria Gardens",
+        "city": "North Samuelbury",
+        "state": "Utah",
+        "zip": "84955"
+    },
+    "contact": {
+        "phone": "350-498-5010x59304",
+        "servicePhone": "800729165"
+    },
+    "birthday": "1918-07-01",
+    "ip": "154.64.191.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Become occur rest manager.\nMajor itself few long his military authority to. Avoid party it after begin and what. Thus loss day analysis few.",
+        "bio": "Big marriage rest. By seek certainly size kind by. Although include appear program help whose management pattern. Total into police two away woman or.\nSay doctor catch account hand wait."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
