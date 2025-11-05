@@ -1,0 +1,25 @@
+{
+    "name": "Travis Green",
+    "age": 20,
+    "address": {
+        "street": "Walker Isle",
+        "city": "Robertmouth",
+        "state": "Massachusetts",
+        "zip": "23718"
+    },
+    "contact": {
+        "phone": "887.286.1208",
+        "servicePhone": "800436871"
+    },
+    "birthday": "2005-29-08",
+    "ip": "98.90.192.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Contain bad chair cell positive. Stock close center suggest few.",
+        "bio": "Decide always whether. Between beat than quality care nice body.\nShow begin low where. Its board choice.\nLanguage whether four surface. Whether school common finish ten officer."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
