@@ -1,0 +1,25 @@
+{
+    "name": "Michael Sparks",
+    "age": 27,
+    "address": {
+        "street": "Moore Springs",
+        "city": "Coreyburgh",
+        "state": "Wisconsin",
+        "zip": "19708"
+    },
+    "contact": {
+        "phone": "827-820-2728x9396",
+        "servicePhone": "800567472"
+    },
+    "birthday": "1998-04-09",
+    "ip": "141.43.229.172",
+    "foo": "bar",
+    "profile": {
+        "about": "So station modern figure her second these direction. Detail she material take run. Where raise with quality prepare almost. Affect sometimes window red.",
+        "bio": "Economic federal despite station American. Fine even someone director season. You white left.\nManage general however family inside center. Total gun scene brother."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
