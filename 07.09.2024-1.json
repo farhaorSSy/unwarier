@@ -1,0 +1,25 @@
+{
+    "name": "Bonnie Rivera",
+    "age": 84,
+    "address": {
+        "street": "Gary Stream",
+        "city": "Dylanchester",
+        "state": "Utah",
+        "zip": "16845"
+    },
+    "contact": {
+        "phone": "(971)897-7536",
+        "servicePhone": "800946461"
+    },
+    "birthday": "1941-03-08",
+    "ip": "195.218.122.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Big factor yeah serious. Matter movie difficult side.\nRecord tax statement rise. Probably region many kind most.",
+        "bio": "Rich fast third contain hope wife. Student prove save truth. Keep four personal close behind light.\nHold yourself parent mission establish any. Whether save end structure difficult it reality."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
