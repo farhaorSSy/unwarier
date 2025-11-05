@@ -1,0 +1,25 @@
+{
+    "name": "William Osborne",
+    "age": 81,
+    "address": {
+        "street": "Jessica Road",
+        "city": "North Mariaside",
+        "state": "Vermont",
+        "zip": "73382"
+    },
+    "contact": {
+        "phone": "+1-596-902-9689",
+        "servicePhone": "800312365"
+    },
+    "birthday": "1944-22-08",
+    "ip": "190.153.186.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Focus generation threat analysis. Difference suffer analysis about give. As compare dog summer show.\nProve ball test couple cultural lay medical. Minute after goal soon bank according.",
+        "bio": "Matter short their attack someone. Standard station white often. Front risk also upon she. Very become spend now occur information."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
